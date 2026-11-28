@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-38-0b0b0b" alt="38 skills">
   <img src="https://img.shields.io/badge/built%20for-Claude%20%C2%B7%20open%20Agent%20Skills%20format-0b0b0b" alt="Built for Claude, in the open Agent Skills format">
-  <a href="https://github.com/IslaIntel/otto-content-skills"><img src="https://img.shields.io/github/stars/IslaIntel/otto-content-skills?style=social" alt="Star this repo on GitHub"></a>
+  <a href="https://github.com/ottowebmaster/otto-content-skills"><img src="https://img.shields.io/github/stars/ottowebmaster/otto-content-skills?style=social" alt="Star this repo on GitHub"></a>
 </p>
 
 ---
@@ -91,10 +91,10 @@ Step-by-step with screenshots: [How do I connect Claude?](https://ottowebmaster.
 
 | Where you use Claude | How |
 |---|---|
-| **claude.ai / Claude desktop / Cowork** | Download `otto-content-skills-plugin.zip` from [Releases](https://github.com/IslaIntel/otto-content-skills/releases/latest), then **Customize → Plugins → Upload plugin**. All 38 skills at once. Or zip a single skill folder and upload it under **Customize → Skills**. **Code execution and file creation** must be on (Settings → Capabilities). |
-| **Claude Code (terminal)** | In a Claude Code terminal session: `/plugin marketplace add IslaIntel/otto-content-skills` then `/plugin install otto-content-skills@otto-content-skills`. These commands don't work in the desktop app's chat box; there, use the plugin zip above. |
-| **Let Claude Code do it** | Paste this into Claude Code: *"Install the skills from https://github.com/IslaIntel/otto-content-skills"*. Claude Code can clone the repo and run the installer (`install.sh`, or `install.ps1` on Windows), which copies the skills into `~/.claude/skills`. |
-| **Copy the files** | `git clone https://github.com/IslaIntel/otto-content-skills`, then `cd otto-content-skills`, then `./install.sh` (macOS / Linux) or `powershell -ExecutionPolicy Bypass -File .\install.ps1` (Windows). A folder with the same skill name in `~/.claude/skills` is replaced. |
+| **claude.ai / Claude desktop / Cowork** | Download `otto-content-skills-plugin.zip` from [Releases](https://github.com/ottowebmaster/otto-content-skills/releases/latest), then **Customize → Plugins → Upload plugin**. All 38 skills at once. Or zip a single skill folder and upload it under **Customize → Skills**. **Code execution and file creation** must be on (Settings → Capabilities). |
+| **Claude Code (terminal)** | In a Claude Code terminal session: `/plugin marketplace add ottowebmaster/otto-content-skills` then `/plugin install otto-content-skills@otto-content-skills`. These commands don't work in the desktop app's chat box; there, use the plugin zip above. |
+| **Let Claude Code do it** | Paste this into Claude Code: *"Install the skills from https://github.com/ottowebmaster/otto-content-skills"*. Claude Code can clone the repo and run the installer (`install.sh`, or `install.ps1` on Windows), which copies the skills into `~/.claude/skills`. |
+| **Copy the files** | `git clone https://github.com/ottowebmaster/otto-content-skills`, then `cd otto-content-skills`, then `./install.sh` (macOS / Linux) or `powershell -ExecutionPolicy Bypass -File .\install.ps1` (Windows). A folder with the same skill name in `~/.claude/skills` is replaced. |
 
 ### 3. Try it
 
@@ -114,7 +114,7 @@ Why did my last reel flop?
 > On claude.ai, put the **brand card** that brand-brain gives you into a Claude **Project**, and run your chats inside that Project. The skills then stop asking which account, timezone or style you want.
 
 > [!NOTE]
-> **Like it?** [⭐ Star the repo](https://github.com/IslaIntel/otto-content-skills) (top right on GitHub). It's free, takes one click, and keeps new skills coming.
+> **Like it?** [⭐ Star the repo](https://github.com/ottowebmaster/otto-content-skills) (top right on GitHub). It's free, takes one click, and keeps new skills coming.
 
 ## The skills
 
@@ -203,6 +203,8 @@ All of them work. They differ in where your settings live and what Claude can do
 
 The skills follow the open [Agent Skills](https://agentskills.io) format (a folder with a `SKILL.md`), and Otto is a standard remote MCP connector. So they should work in any AI app that supports both:
 
+The official connector, with these same 38 skills bundled for Cursor, Grok, Claude, Codex, Gemini CLI, and VS Code, is [ottowebmaster/otto](https://github.com/ottowebmaster/otto). This repository stays the Claude skills pack. [Connect an agent](https://ottowebmaster.com/mcp).
+
 | App | Connect Otto | Add the skills |
 |---|---|---|
 | **ChatGPT** (Business, Enterprise, Edu) | [Otto's ChatGPT guide](https://ottowebmaster.com/introduction/mcp/chatgpt) | Per ChatGPT's docs: **Skills → Create → Upload from computer**, one skill folder (zipped) at a time |
@@ -264,7 +266,7 @@ Ideas, bug reports and new skills are welcome: open an issue or a pull request. 
 
 ## Star the repo
 
-If a skill saved you an hour, [⭐ star the repo](https://github.com/IslaIntel/otto-content-skills). GitHub has no one-click star link, so it's the ☆ **Star** button at the top right of this page. Stars tell us people want more of these, and help other small businesses find them.
+If a skill saved you an hour, [⭐ star the repo](https://github.com/ottowebmaster/otto-content-skills). GitHub has no one-click star link, so it's the ☆ **Star** button at the top right of this page. Stars tell us people want more of these, and help other small businesses find them.
 
 ## License
 
