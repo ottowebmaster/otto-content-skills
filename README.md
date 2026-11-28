@@ -201,7 +201,9 @@ All of them work. They differ in where your settings live and what Claude can do
 
 ## Use it outside Claude
 
-The skills follow the open [Agent Skills](https://agentskills.io) format (a folder with a `SKILL.md`), and Otto is a standard remote MCP connector. So they should work in any AI app that supports both:
+The skills follow the open [Agent Skills](https://agentskills.io) format (a folder with a `SKILL.md`), and Otto is a standard remote MCP connector. So they should work in any AI app that supports both.
+
+The official connector, with these same 38 skills bundled for Cursor, Grok, Claude, Codex, Gemini CLI, and VS Code, is [ottowebmaster/otto](https://github.com/ottowebmaster/otto). This repository stays the Claude skills pack.
 
 | App | Connect Otto | Add the skills |
 |---|---|---|
